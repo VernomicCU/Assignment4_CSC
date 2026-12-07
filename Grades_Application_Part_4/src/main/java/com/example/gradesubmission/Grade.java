@@ -10,6 +10,8 @@ public class Grade {
     private String name;
     @NotBlank(message = "Subject cannot be blank")
     private String subject;
+    @NotBlank(message = "Minor cannot be blank")
+    private String minor;
     private String score;
     private String id;
 
